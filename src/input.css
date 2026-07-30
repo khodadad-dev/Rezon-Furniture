@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@layer Header{
+    .picture-header{
+        @apply w-50 h-40 object-cover ;
+    }
+    .btn-header{
+        @apply w-40 h-15 flex-layer rounded-3xl;
+    }
+    .btn-header2{
+        @apply w-15 h-15 flex-layer rounded-full;
+    }
+    
+}
+
+@layer Hero-Section{
+    .btn-hero{
+         @apply w-45 h-12 flex-layer rounded-3xl;
+    }
+}
+
+@utility flex-layer {
+    @apply flex justify-center items-center ;
+    }
+
+
+
+@theme{
+    --sienna:#B89A73;
+    --gray:#4b4a4a;
+    --Cream:#eee6de;
+    --hover-sienna:#C9A57A;  
+    --border-gray:#dbdbdbe1; 
+    --bg-btn-gray:#F8FAFC;  
+    --shadow-gray: 0 2px 12px rgba(0,0,0,0.06); 
+    --white-blur:#b6b6b6bb;
+    --black-blur:#111111cc;
+
+}
+
+
+
+
+
+
+
+
+
